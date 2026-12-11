@@ -7,7 +7,7 @@ The website presents selected projects, production engineering experience, and t
 
 ## Live Website
 
-[View the portfolio](YOUR_DEPLOYMENT_URL)
+[View the portfolio](https://abdilar.ir)
 
 ## Purpose
 
@@ -46,7 +46,7 @@ A case study about technical decision-making, mentoring, onboarding documentatio
 - Next.js
 - React
 - TypeScript
-- CSS Modules or Tailwind CSS
+- SCSS Modules
 - Jest
 - React Testing Library
 - Playwright
