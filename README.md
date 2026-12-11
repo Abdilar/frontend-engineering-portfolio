@@ -1,5 +1,5 @@
 
-# Frontend Engineering Portfolio
+# My Portfolio
 
 My professional portfolio as a Senior Frontend Engineer, built with Next.js and TypeScript.
 
