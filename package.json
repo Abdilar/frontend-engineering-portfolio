@@ -23,8 +23,9 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
-    "eslint": "^10",
+    "eslint": "^9.39.5",
     "eslint-config-next": "16.5.1",
+    "sass": "^1.109.0",
     "typescript": "^5"
   },
   "packageManager": "pnpm@12.29.0"
