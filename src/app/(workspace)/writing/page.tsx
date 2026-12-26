@@ -1,5 +1,5 @@
-export default function WritingPage() {
+export default function ArticlePage() {
   return (
-    <main>Writing Page</main>
+    <main>Article Page</main>
   )
 }
