@@ -1,10 +1,13 @@
 import { ProjectDetails } from "@/components/pages";
 import { Suspense } from "react";
+import ProjectDetailsLoading from "./loading";
 
-export default function ProjectDetailsPage({params}: PageProps<'/projects/[slug]'>) {
+export default function ProjectDetailsPage({
+  params,
+}: PageProps<"/projects/[slug]">) {
   return (
-    <Suspense fallback={<span>Project loading...</span>}>
-      <ProjectDetails params={params}/>
+    <Suspense fallback={<ProjectDetailsLoading />}>
+      <ProjectDetails params={params} />
     </Suspense>
-  )
+  );
 }
