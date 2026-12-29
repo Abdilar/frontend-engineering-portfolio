@@ -1,5 +1,10 @@
+import { Suspense } from "react";
+import ProjectsLoading from "./loading";
+
 export default function ProjectsPage() {
   return (
-    <main>Projects Page</main>
-  )
+    <Suspense fallback={<ProjectsLoading />}>
+      <main>Projects Page</main>
+    </Suspense>
+  );
 }
