@@ -1,3 +1,5 @@
+'use client'
+
 import Link from "next/link";
 import { INavLinkProps } from "./NavLink.model";
 import { usePathname } from "next/navigation";
