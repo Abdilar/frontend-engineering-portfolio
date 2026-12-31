@@ -1,4 +1,4 @@
-import { NavLink } from "../common";
+import { NavLink } from "..";
 import { Suspense } from "react";
 
 export const Header = () => {

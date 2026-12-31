@@ -1,4 +1,4 @@
-import { NotFoundFallback } from "@/components/common";
+import { NotFoundFallback } from "@/components";
 
 export default function RootNotFound() {
   return (
