@@ -7,11 +7,13 @@ export const NotFoundFallback = ({
   href,
   linkLabel,
 }: INotFoundFallbackProps) => {
-  <section>
-    <span>404</span>
-    <h2>{title}</h2>
-    <p>{description}</p>
+  return (
+    <section>
+      <span>404</span>
+      <h2>{title}</h2>
+      <p>{description}</p>
 
-    <Link href={href}>{linkLabel}</Link>
-  </section>;
-}
+      <Link href={href}>{linkLabel}</Link>
+    </section>
+  );
+};
