@@ -1,6 +1,6 @@
 "use client";
 
-import { ErrorFallback } from "@/components/common";
+import { ErrorFallback } from "@/components";
 import { IErrorProps } from "../error.model";
 
 export default function WorkspaceError({ reset }: IErrorProps) {

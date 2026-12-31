@@ -1,7 +1,7 @@
 "use client";
 
 import { IErrorProps } from "@/app/error.model";
-import { ErrorFallback } from "@/components/common";
+import { ErrorFallback } from "@/components";
 
 export default function ProjectsError({ reset }: IErrorProps) {
   return (

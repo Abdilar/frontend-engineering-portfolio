@@ -1,2 +1,5 @@
+export * from './error-fallback'
 export * from './footer'
 export * from './header'
+export * from './nav-link'
+export * from './not-found-fallback'
