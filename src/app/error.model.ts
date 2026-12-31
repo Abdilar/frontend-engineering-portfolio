@@ -1,3 +1,8 @@
 export interface IErrorProps {
-  reset: VoidFunction
+  reset: VoidFunction;
+}
+
+export interface IGlobalErrorProps {
+  error: Error & { digest?: string };
+  reset: VoidFunction;
 }
