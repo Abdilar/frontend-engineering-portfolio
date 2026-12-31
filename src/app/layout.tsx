@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import "./globals.scss";
+import "@/styles/global.scss";
 import { Footer, Header } from "@/components";
 
 export const metadata: Metadata = {
